@@ -1,0 +1,66 @@
+{
+  "agent_name": "Job Match Agent",
+  "agent_id": "699a8035315da8d55b45178c",
+  "description": "Performs semantic job matching against candidate profiles and generates explainable match breakdowns with weighted scoring across skills, experience, and location dimensions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "matched_jobs": [
+      {
+        "job_title": "string",
+        "company": "string",
+        "location": "string",
+        "salary_range": "string",
+        "remote": "boolean",
+        "match_percentage": "number",
+        "confidence": "number",
+        "skills_match_pct": "number",
+        "experience_match_pct": "number",
+        "location_match_pct": "number",
+        "weighted_final_score": "number",
+        "matching_skills": [
+          "string"
+        ],
+        "missing_skills": [
+          "string"
+        ],
+        "explanation": "string"
+      }
+    ],
+    "total_matches": "number",
+    "search_metadata": {
+      "filters_applied": "string",
+      "model_used": "string"
+    }
+  },
+  "example_response": {
+    "matched_jobs": [
+      {
+        "job_title": "sample string",
+        "company": "sample string",
+        "location": "sample string",
+        "salary_range": "sample string",
+        "remote": false,
+        "match_percentage": 0,
+        "confidence": 0,
+        "skills_match_pct": 0,
+        "experience_match_pct": 0,
+        "location_match_pct": 0,
+        "weighted_final_score": 0,
+        "matching_skills": [
+          "sample string"
+        ],
+        "missing_skills": [
+          "sample string"
+        ],
+        "explanation": "sample string"
+      }
+    ],
+    "total_matches": 0,
+    "search_metadata": {
+      "filters_applied": "sample string",
+      "model_used": "sample string"
+    }
+  }
+}

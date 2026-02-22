@@ -1,0 +1,70 @@
+{
+  "agent_name": "Recruiter Ranking Agent",
+  "agent_id": "699a8035d5e86513c94d3197",
+  "description": "Ranks applicants for open roles using AI scoring with skill heatmaps, bias detection checks, duplicate detection, and detailed ranking rationale for each candidate.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ranked_applicants": [
+      {
+        "name": "string",
+        "email": "string",
+        "ai_ranking_score": "number",
+        "skill_heatmap": [
+          {
+            "skill": "string",
+            "proficiency": "number"
+          }
+        ],
+        "bias_check_status": "string",
+        "bias_flags": [
+          "string"
+        ],
+        "duplicate_detected": "boolean",
+        "ranking_rationale": "string",
+        "resume_highlights": [
+          "string"
+        ]
+      }
+    ],
+    "total_applicants": "number",
+    "role_title": "string",
+    "screening_time_saved_minutes": "number"
+  },
+  "example_response": {
+    "ranked_applicants": [
+      {
+        "name": "sample string",
+        "email": "sample string",
+        "ai_ranking_score": 0,
+        "skill_heatmap": [
+          {
+            "skill": "sample string",
+            "proficiency": 0
+          }
+        ],
+        "bias_check_status": "sample string",
+        "bias_flags": [
+          "sample string"
+        ],
+        "duplicate_detected": false,
+        "ranking_rationale": "sample string",
+        "resume_highlights": [
+          "sample string"
+        ]
+      }
+    ],
+    "total_applicants": 0,
+    "role_title": "sample string",
+    "screening_time_saved_minutes": 0
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

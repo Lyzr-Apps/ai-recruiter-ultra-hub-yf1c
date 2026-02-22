@@ -1,0 +1,70 @@
+{
+  "agent_name": "Resume Intelligence Agent",
+  "agent_id": "699a8034c1653e1be7d96255",
+  "description": "Analyzes uploaded resumes to produce ATS compatibility scores (0-100), optimization suggestions, gap analysis, A/B comparison results, confidence scores, and parsing engine metadata.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ats_score": "number",
+    "optimization_suggestions": [
+      {
+        "category": "string",
+        "priority": "string",
+        "text": "string"
+      }
+    ],
+    "gap_analysis": [
+      {
+        "skill": "string",
+        "severity": "string",
+        "recommendation": "string"
+      }
+    ],
+    "confidence_percentage": "number",
+    "parsing_engine": "string",
+    "fallback_used": "boolean",
+    "resume_summary": "string",
+    "keyword_matches": [
+      "string"
+    ],
+    "missing_keywords": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "ats_score": 0,
+    "optimization_suggestions": [
+      {
+        "category": "sample string",
+        "priority": "sample string",
+        "text": "sample string"
+      }
+    ],
+    "gap_analysis": [
+      {
+        "skill": "sample string",
+        "severity": "sample string",
+        "recommendation": "sample string"
+      }
+    ],
+    "confidence_percentage": 0,
+    "parsing_engine": "sample string",
+    "fallback_used": false,
+    "resume_summary": "sample string",
+    "keyword_matches": [
+      "sample string"
+    ],
+    "missing_keywords": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

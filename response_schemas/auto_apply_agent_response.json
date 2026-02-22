@@ -1,0 +1,46 @@
+{
+  "agent_name": "Auto-Apply Agent",
+  "agent_id": "699a8035b0da46f6ada21c6d",
+  "description": "Processes queued job applications in Assist or Semi-Auto mode, enforces daily limits and privacy constraints, and logs each submission with full audit trails.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "applications_processed": "number",
+    "applications_submitted": [
+      {
+        "company": "string",
+        "role": "string",
+        "status": "string",
+        "date": "string",
+        "human_in_loop": "boolean",
+        "mode_used": "string"
+      }
+    ],
+    "daily_limit_remaining": "number",
+    "errors": [
+      "string"
+    ],
+    "audit_summary": "string",
+    "privacy_mode_active": "boolean"
+  },
+  "example_response": {
+    "applications_processed": 0,
+    "applications_submitted": [
+      {
+        "company": "sample string",
+        "role": "sample string",
+        "status": "sample string",
+        "date": "sample string",
+        "human_in_loop": false,
+        "mode_used": "sample string"
+      }
+    ],
+    "daily_limit_remaining": 0,
+    "errors": [
+      "sample string"
+    ],
+    "audit_summary": "sample string",
+    "privacy_mode_active": false
+  }
+}

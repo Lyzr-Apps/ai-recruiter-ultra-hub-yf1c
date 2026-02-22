@@ -1,0 +1,72 @@
+{
+  "workflow_name": "CRIOS - AI Career & Recruitment Intelligence OS",
+  "workflow_description": "Dual-sided career and recruitment platform with 4 independent AI agents for resume analysis, job matching, auto-applying, and recruiter ranking.",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "resume_intelligence_agent",
+      "type": "Agent",
+      "label": "Resume Intelligence Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699a8034c1653e1be7d96255",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    {
+      "id": "job_match_agent",
+      "type": "Agent",
+      "label": "Job Match Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699a8035315da8d55b45178c",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    {
+      "id": "auto_apply_agent",
+      "type": "Agent",
+      "label": "Auto-Apply Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699a8035b0da46f6ada21c6d",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1
+    },
+    {
+      "id": "recruiter_ranking_agent",
+      "type": "Agent",
+      "label": "Recruiter Ranking Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699a8035d5e86513c94d3197",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {"source": "input_node", "target": "resume_intelligence_agent"},
+    {"source": "input_node", "target": "job_match_agent"},
+    {"source": "input_node", "target": "auto_apply_agent"},
+    {"source": "input_node", "target": "recruiter_ranking_agent"},
+    {"source": "resume_intelligence_agent", "target": "output_node"},
+    {"source": "job_match_agent", "target": "output_node"},
+    {"source": "auto_apply_agent", "target": "output_node"},
+    {"source": "recruiter_ranking_agent", "target": "output_node"}
+  ]
+}
